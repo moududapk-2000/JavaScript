@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<span id="result"></span>
+    <script>
+        let marks = prompt("Input Your number");
+
+        if (marks <0 || marks >100) {
+            document.getElementById('result').innerHTML = "Not Valid";
+
+        }
+        else if (marks<=32) {
+            document.getElementById('result').innerHTML = "Fail";
+
+        }
+        else if (marks<49) {
+             document.getElementById('result').innerHTML = "D";
+        }
+        else if (marks<59) {
+             document.getElementById('result').innerHTML = "C";
+        }
+        else if (marks<69) {
+             document.getElementById('result').innerHTML = "A-";
+        }
+        else if (marks<79) {
+             document.getElementById('result').innerHTML = "A";
+        }
+        else if (marks<100) {
+             document.getElementById('result').innerHTML = "A+";
+        }
+    </script>
+</body>
+</html>
