@@ -6,6 +6,34 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <span id="result"></span>
+
+    <script>
+        let userInput = prompt("Input your Number");
+
+        if (userInput<0 || userInput>100) {
+            document.getElementById('result').innerHTML = "Not Vallid";
+            
+        }
+        else if(userInput<40) {
+            document.getElementById('result').innerHTML = "Fail";
+
+        }
+        else if (userInput<50) {
+            document.getElementById('result').innerHTML = "D";
+        }
+        else if (userInput<60) {
+            document.getElementById('result').innerHTML = "C"
+        }
+        else if (userInput<70) {
+            document.getElementById('result').innerHTML = "A-"
+        }
+        else if(userInput<80) {
+            document.getElementById('result').innerHTML = "A"
+        }
+        else if(userInput>=80) {
+            document.getElementById('result').innerHTML = "A+"
+        }
+    </script>
 </body>
 </html>
