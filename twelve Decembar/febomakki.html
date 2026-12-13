@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let userInput =Number( prompt("input limit"));
+
+        let N1 = 0;
+        let N2 = 1;
+         document.write(N1+ "<br>");
+         document.write(N2+ "<br>");
+
+         for (let i=3; i<= userInput; i++) {
+            let sum = N1+N2;
+            N1=N2;
+            N2=sum;
+
+            document.write(sum+"<br>");
+
+         }
+    </script>
+</body>
+</html>
