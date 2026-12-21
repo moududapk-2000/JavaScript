@@ -51,7 +51,7 @@
         const location = document.getElementById('location').value;
         const gender = document.querySelector('input[type=radio]:checked').value;
 
-        const subject = document.querySelectorAll('input[type=radio]:checked');
+        const subject = document.querySelectorAll('input[type=checkbox]:checked');
         let sub =[];
 
         for (let i=0; i<subject.length; i++) {
@@ -64,16 +64,16 @@
         "Contact: " + contact + "\n" +
         "Remark: " + remark + "\n" +
         "Gender: " + gender + "\n" +
-        "Subject: " + subject.join(", ") + "\n" +
+        "Subject: " + sub.join(", ") + "\n" +
         "Location: " + location + "\n";
 
         let newWindow = window.open('', ' _blank');
-        newWindow.document.write(output);
+        newWindow.document.write( '<pre>'+ output +'</pre>');
 
     }
 
-    let form =document.getElementById(regForm);
-    form.addEventListener('Submit',formData );
+    let form =document.getElementById('regForm');
+    form.addEventListener('submit',formData );
 
 
    </script>
