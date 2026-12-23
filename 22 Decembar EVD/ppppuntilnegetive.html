@@ -7,10 +7,16 @@
 </head>
 <body>
     
-
     <script>
-        let result = 50<40 ? "Yes": "No";
-        document.write(result);
+        let numbers=Number(prompt("enput your Number"));
+        let sum=0;
+
+        while (numbers>0){
+            sum += numbers;
+             numbers=Number(prompt("enput your Number"));
+        }
+
+        document.write(sum);
     </script>
 </body>
 </html>

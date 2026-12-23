@@ -7,20 +7,15 @@
 </head>
 <body>
     
-
     <script>
-        let inputYear =prompt("Enter Year");
-        if (inputYear % 4 ==0 && inputYear % 100  !=0 || inputYear % 400 ==0) {
-            document.write("LeapYear");
+        let userInput=Number(prompt("Enter your Number"));
+        let factorial=1;
+
+        for(i=1; i<=userInput; i++){
+            factorial *=i;
 
         }
-        else {
-             document.write(" Not LeapYear");
-
-        }
-
-
-
+        document.write(`${userInput} of factorial is ${factorial}`);
     </script>
 </body>
 </html>
