@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="">Product Quantity</label>
+    <input type="text" name="" id="productQuantity" oninput=""><br>
+    <label for="">Product Price</label>
+    <input type="text" name="" id="productPrice" oninput=""><br>
+    <label for="">Total Price</label>
+    <input type="text" name="" id="totalPrice"><br>
+
+    <label for="">Discount Percentage</label>
+    <input type="text" name="" id="discountPercentage" oninput=""><br>
+    <label for="" id="discountAmount">Discount Amount 0</label><br>
+    <label for="">Total Prize After Discount</label>
+    <input type="text" name="" id="totalPriseAfterDiscount">
+
+
+    <script>
+        function calculateTotalPrice () {
+            let productQuantity =document.getElementById('productQuantity').value;
+            let productPrice =document.getElementById('productPrice').value;
+
+            let totPrice = productQuantity * productPrice;
+            document.getElementById('totPrice').value = totPrice;
+        }
+    </script>
+</body>
+</html>
