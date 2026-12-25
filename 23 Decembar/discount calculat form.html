@@ -7,14 +7,14 @@
 </head>
 <body>
     <label for="">Product Quantity</label>
-    <input type="text" name="" id="productQuantity" oninput=""><br>
+    <input type="text" name="" id="productQuantity" oninput="calculateTotalPrice () "><br>
     <label for="">Product Price</label>
-    <input type="text" name="" id="productPrice" oninput=""><br>
+    <input type="text" name="" id="productPrice" oninput="calculateTotalPrice () "><br>
     <label for="">Total Price</label>
     <input type="text" name="" id="totalPrice"><br>
 
     <label for="">Discount Percentage</label>
-    <input type="text" name="" id="discountPercentage" oninput=""><br>
+    <input type="text" name="" id="discountPercentage" oninput="calculatediscount ()"><br>
     <label for="" id="discountAmount">Discount Amount 0</label><br>
     <label for="">Total Prize After Discount</label>
     <input type="text" name="" id="totalPriseAfterDiscount">
@@ -26,7 +26,18 @@
             let productPrice =document.getElementById('productPrice').value;
 
             let totPrice = productQuantity * productPrice;
-            document.getElementById('totPrice').value = totPrice;
+            document.getElementById('totalPrice').value = totPrice;
+        }
+        function calculatediscount () {
+            let totalPrice =document.getElementById('totalPrice').value;
+            let discountPercentage =document.getElementById('discountPercentage').value;
+            let totalPriseAfterDiscount =document.getElementById('totalPriseAfterDiscount').value;
+
+            let disAmount = totalPrice*(discountPercentage/100);
+
+            document.getElementById('discountAmount').innerHTML= "Discount Amount= " + disAmount;
+
+            document.getElementById('totalPriseAfterDiscount').value =totalPrice-disAmount;
         }
     </script>
 </body>

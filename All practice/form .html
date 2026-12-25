@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="" id="regForm">
+        <label for="">Name</label>
+        <input type="text" name="" id="name"><br>
+        <label for="">Contact</label>
+        <input type="text" name="" id="contact"><br>
+
+        <label for="">Gender</label>
+        <input type="radio" value="Male" name="gender" id="">Male
+        <input type="radio" value="Female" name="gender" id="">Female
+        <input type="radio" value="Others" name="gender" id="">Others <br>
+
+        <label for="">Location</label>
+        <select name="" id="location">
+            <option value="Dhanmondi">Dhanmondi</option>
+            <option value="Savar">Savar</option>
+            <option value="Uttara">Uttara</option>
+        </select> <br>
+
+        <label for="">Subject</label>
+        <input type="checkbox" value="JEE" name="" id="">JEE
+        <input type="checkbox" value="DDD" name="" id="">DDD
+        <input type="checkbox" value="NT" name="" id="">NT
+        <br>
+
+        <label for="">Remark</label><br>
+        <textarea  id="remark" cols="15" rows="3"></textarea> <br>
+
+        <input type="reset" value="Reset" >
+        <input type="submit" value="Submit" >
+
+
+    </form>
+
+    <script>
+        function formData (event) {
+            event.preventdefault();
+
+            
+        const name = document.getElementById('name').value;
+        const contact = document.getElementById('contact').value;
+        const gender = document.querySelector('input[type=radio]:checked').value;
+        const location = document.getElementById('location').value;
+
+        const subject = document.querySelectorAll('input[type=checkbox]:checked');
+        let sub = [];
+        for (let i = 0; i < subject.length; i++) {
+            sub.push(subject[i].value);
+        }
+
+        const remark = document.getElementById('remark').value;
+
+        let output = "Name: " + name + "\n" +
+            "Contact: " + contact + "\n" +
+            "Gender: " + gender + "\n" +
+            "Location: " + location + "\n" +
+            "Subject: " + sub.join(" ,") + "\n" +
+            "Remark: " + remark + "\n" ;
+
+            let newWindow =window.open('',' _blank');
+            newWindow.document.write("<pre>"+ output +"</pre>");
+
+    }
+
+    let form =document.getElementById('regForm');
+    form.addEventListener('submit', formData);
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
