@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let userInput=[1,21,25,11,54,52,89,10];
+        for(let i=0; i<=userInput.length-1; i++){
+            for(let j=0; j<=userInput.length-1-i; j++){
+                if(userInput[j]>userInput[j+1]){
+                    let temp=userInput[j];
+                    userInput[j]=userInput[j+1];
+                    userInput[j+1]=temp;
+
+                }
+
+            }
+            
+
+        }
+        document.write(userInput + "<br>");
+    </script>
+</body>
+</html>
