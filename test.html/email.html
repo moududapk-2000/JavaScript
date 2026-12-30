@@ -10,15 +10,22 @@
     
     <script>
        let userInput=prompt("Enter Email");
-        let pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
-        if(pattern.test(userInput)){
-            document.write("Email Address is Correct.");
+       if(userInput.includes("@") && userInput.includes(".")){
+        document.write("Email Address Is Correct");
+       }
+       else{
+         document.write("Email Address Is Not Correct");
+       }
+        // let pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
-        }
-        else{
-             document.write("Email Address is Not Correct.");
-        }
+        // if(pattern.test(userInput)){
+        //     document.write("Email Address is Correct.");
+
+        // }
+        // else{
+        //      document.write("Email Address is Not Correct.");
+        // }
     </script>
 </body>
 </html>
